@@ -36,6 +36,9 @@ Blocks a known exploit in the game's built-in HTTP server that allows unauthenti
 
 See the [vulnerability announcement](https://wiki.starrupture-utilities.com/en/dedicated-server/Vulnerability-Announcement) for details.
 
+### Player Rules View
+With ServerUtility installed, its window shows which mod features the server you're on lets you use. It's read-only.
+
 ### Admin API
 
 An HTTP JSON API for remote server administration.
